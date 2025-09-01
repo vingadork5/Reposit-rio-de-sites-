@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Coralytics - Transforme seus dados em insights poderosos. Especialistas em análise de dados, Business Intelligence, dashboards interativos e consultoria empresarial.">
+  <meta name="keywords"
+    content="análise de dados, business intelligence, dashboard, consultoria empresarial, data analytics, relatórios, KPI, métricas, coralytics">
+  <meta name="author" content="Coralytics">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#4a90e2">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Coralytics - Transforme Dados em Insights Poderosos">
+  <meta property="og:description"
+    content="Especialistas em análise de dados e Business Intelligence. Criamos dashboards interativos e oferecemos consultoria estratégica para seu negócio crescer.">
+  <meta property="og:url" content="https://coralytics.com">
+  <meta property="og:image" content="https://coralytics.com/assets/og-image.jpg">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Coralytics - Transforme Dados em Insights Poderosos">
+  <meta name="twitter:description"
+    content="Especialistas em análise de dados e Business Intelligence. Dashboards interativos e consultoria estratégica.">
+  <meta name="twitter:image" content="https://coralytics.com/assets/twitter-image.jpg">
+
+  <title>Coralytics - Análise de Dados e Business Intelligence</title>
+
+  <!-- Preload critical resources -->
+  <link rel="preload" href="style.css" as="style">
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+    as="style">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📊</text></svg>">
+  <link rel="apple-touch-icon" sizes="180x180" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📊</text></svg>">
+</head>
+
+<body>
+  <!-- Skip to main content for accessibility -->
+  <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+
+  <header class="navbar" role="banner">
+    <div class="navbar-container">
+      <div class="logo">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="#4a90e2"/>
+          <path d="M8 20L12 16L16 18L20 14L24 16" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="12" cy="16" r="2" fill="white"/>
+          <circle cx="16" cy="18" r="2" fill="white"/>
+          <circle cx="20" cy="14" r="2" fill="white"/>
+          <circle cx="24" cy="16" r="2" fill="white"/>
+        </svg>
+        <span>Coralytics</span>
+      </div>
+
+      <button class="menu-toggle" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="main-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="menu" id="main-menu" role="navigation" aria-label="Menu principal">
+        <ul>
+          <li class="dropdown">
+            <a href="#servicos" aria-haspopup="true" aria-expanded="false">
+              <i class="fas fa-cogs" aria-hidden="true"></i>
+              Serviços
+            </a>
+            <ul class="dropdown-menu" role="menu" aria-label="Submenu Serviços">
+              <li><a href="#consultoria" role="menuitem">
+                  <i class="fas fa-lightbulb" aria-hidden="true"></i>
+                  Consultoria Estratégica
+                </a></li>
+              <li><a href="#dashboards" role="menuitem">
+                  <i class="fas fa-chart-line" aria-hidden="true"></i>
+                  Dashboards Interativos
+                </a></li>
+              <li><a href="#business-intelligence" role="menuitem">
+                  <i class="fas fa-brain" aria-hidden="true"></i>
+                  Business Intelligence
+                </a></li>
+            </ul>
+          </li>
+          <li class="dropdown">
+            <a href="#sobre" aria-haspopup="true" aria-expanded="false">
+              <i class="fas fa-info-circle" aria-hidden="true"></i>
+              Sobre
+            </a>
+            <ul class="dropdown-menu" role="menu" aria-label="Submenu Sobre">
+              <li><a href="#nossa-historia" role="menuitem">
+                  <i class="fas fa-history" aria-hidden="true"></i>
+                  Nossa História
+                </a></li>
+              <li><a href="#equipe" role="menuitem">
+                  <i class="fas fa-users" aria-hidden="true"></i>
+                  Equipe
+                </a></li>
+              <li><a href="#metodologia" role="menuitem">
+                  <i class="fas fa-cog" aria-hidden="true"></i>
+                  Metodologia
+                </a></li>
+            </ul>
+          </li>
+          <li class="dropdown">
+            <a href="#contato" aria-haspopup="true" aria-expanded="false">
+              <i class="fas fa-envelope" aria-hidden="true"></i>
+              Contato
+            </a>
+            <ul class="dropdown-menu" role="menu" aria-label="Submenu Contato">
+              <li><a href="mailto:contato@coralytics.com" role="menuitem">
+                  <i class="fas fa-envelope" aria-hidden="true"></i>
+                  E-mail
+                </a></li>
+              <li><a href="https://wa.me/5511999999999" role="menuitem" target="_blank" rel="noopener noreferrer">
+                  <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                  WhatsApp
+                </a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="cta-button">
+        <a href="#contato" class="btn-cta" aria-label="Solicitar consultoria gratuita">
+          <i class="fas fa-rocket" aria-hidden="true"></i>
+          Consultoria Gratuita
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero-section" aria-labelledby="hero-title">
+      <div class="hero-background">
+        <div class="hero-shapes" aria-hidden="true">
+          <div class="shape shape-1"></div>
+          <div class="shape shape-2"></div>
+          <div class="shape shape-3"></div>
+          <div class="shape shape-4"></div>
+          <div class="shape shape-5"></div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-text">
+            <span class="hero-tag">Soluções em Data Analytics</span>
+            <h1 id="hero-title" class="hero-title">
+              Transforme seus <span class="highlight">dados</span> em insights <span class="highlight">poderosos</span>
+            </h1>
+            <p class="hero-description">
+              Especialistas em Business Intelligence, dashboards interativos e análise de dados avançada. 
+              Ajudamos empresas a tomar decisões estratégicas baseadas em dados concretos.
+            </p>
+            <div class="hero-buttons">
+              <a href="#contato" class="btn-primary" onclick="handleStartNow()">
+                <i class="fas fa-rocket" aria-hidden="true"></i>
+                Começar Agora
+                <span class="btn-arrow">→</span>
+              </a>
+              <a href="#servicos" class="btn-secondary" onclick="handleViewServices()">
+                <i class="fas fa-play" aria-hidden="true"></i>
+                Ver Nossos Serviços
+              </a>
+            </div>
+            <div class="hero-stats">
+              <div class="stat-item">
+                <span class="stat-number" data-target="150">0</span>
+                <span class="stat-label">Projetos Entregues</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number" data-target="98">0</span>
+                <span class="stat-label">% Satisfação</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number" data-target="24">0</span>
+                <span class="stat-label">h Suporte</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="dashboard-preview">
+              <div class="dashboard-header">
+                <div class="dashboard-controls">
+                  <span class="control-dot red"></span>
+                  <span class="control-dot yellow"></span>
+                  <span class="control-dot green"></span>
+                </div>
+                <div class="dashboard-title">Analytics Dashboard</div>
+              </div>
+              <div class="dashboard-content">
+                <div class="chart-container">
+                  <div class="chart chart-line">
+                    <div class="chart-bars">
+                      <div class="bar" style="height: 60%"></div>
+                      <div class="bar" style="height: 80%"></div>
+                      <div class="bar" style="height: 45%"></div>
+                      <div class="bar" style="height: 90%"></div>
+                      <div class="bar" style="height: 70%"></div>
+                      <div class="bar" style="height: 95%"></div>
+                    </div>
+                  </div>
+                  <div class="chart chart-pie">
+                    <div class="pie-chart">
+                      <div class="pie-segment segment-1"></div>
+                      <div class="pie-segment segment-2"></div>
+                      <div class="pie-segment segment-3"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="metrics-grid">
+                  <div class="metric-card">
+                    <div class="metric-value">+24%</div>
+                    <div class="metric-label">Crescimento</div>
+                  </div>
+                  <div class="metric-card">
+                    <div class="metric-value">1.2M</div>
+                    <div class="metric-label">Usuários</div>
+                  </div>
+                  <div class="metric-card">
+                    <div class="metric-value">R$ 2.4M</div>
+                    <div class="metric-label">Receita</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="floating-badge">
+              <div class="badge-dot"></div>
+              <span>Dados em tempo real</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="servicos" class="services-section" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Nossos Serviços</span>
+          <h2 id="services-title" class="section-title">Soluções completas em Data Analytics</h2>
+          <p class="section-description">
+            Oferecemos uma gama completa de serviços especializados para transformar seus dados em vantagem competitiva
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card" id="consultoria">
+            <div class="service-icon">
+              <i class="fas fa-lightbulb" aria-hidden="true"></i>
+            </div>
+            <h3 class="service-title">Consultoria Estratégica</h3>
+            <p class="service-description">
+              Transformamos dados brutos em estratégias de negócio. Nossa consultoria especializada ajuda sua empresa a tomar decisões baseadas em dados concretos.
+            </p>
+            <ul class="service-features">
+              <li><i class="fas fa-check" aria-hidden="true"></i> Análise de mercado e concorrência</li>
+              <li><i class="fas fa-check" aria-hidden="true"></i> Estratégias de crescimento</li>
+              <li><i class="fas fa-check" aria-hidden="true"></i> Otimização de processos</li>
+              <li><i class="fas fa-check" aria-hidden="true"></i> KPIs e métricas personalizadas</li>
+            </ul>
+            <a href="#contato" class="service-cta">Saiba mais</a>
+          </article>
+
+          <article class="service-card" id="dashboards">
+            <div class="service-icon">
+              <i class="fas fa-chart-line" aria-hidden="true"></i>
+            </div>
+            <h3 class="service-title">Dashboards Interativos</h3>
+            <p class="service-description">
+              Criamos dashboards personalizados que transformam dados complexos em visualizações claras e acionáveis para sua equipe.
+            </p>
+            <ul class="service-features">
+              <li><i class="fas fa-check" aria-hidden="true"></i> Visualizações interativas</li>
+              <li><i class="fas fa-check" aria-hidden="true"></i> Relatórios automatizados</li>
+              <li><i class="fas fa-check" aria-hidden="true"></i> Integração com múltiplas fontes</li>
+              <li><i class="fas fa-check" aria-hidden="true"></i> Acesso mobile e web</li>
+            </ul>
+            <a href="#contato" class="service-cta">Saiba mais</a>
+          </article>
+
+          <article class="service-card" id="business-intelligence">
+            <div class="service-icon">
+              <i class="fas fa-brain" aria-hidden="true"></i>
+            </div>
+            <h3 class="service-title">Business Intelligence</h3>
+            <p class="service-description">
+              Implementamos soluções completas de BI utilizando as mais avançadas técnicas de análise de dados e machine learning.
+            </p>
+            <ul class="service-features">
+              <li><i class="fas fa-check" aria-hidden="true"></i> Análise preditiva</li>
+              <li><i class="fas fa-check" aria-hidden="true"></i> Machine Learning</li>
+              <li><i class="fas fa-check" aria-hidden="true"></i> Data Warehousing</li>
+              <li><i class="fas fa-check" aria-hidden="true"></i> ETL e integração de dados</li>
+            </ul>
+            <a href="#contato" class="service-cta">Saiba mais</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre" class="about-section" aria-labelledby="about-title">
+      <div class="container">
+        <div class="about-content">
+          <div class="about-text">
+            <span class="section-tag">Sobre Nós</span>
+            <h2 id="about-title" class="section-title">Especialistas em transformação digital</h2>
+            <p class="about-description">
+              A Coralytics nasceu da paixão por dados e pela vontade de democratizar o acesso a análises de qualidade empresarial. 
+              Combinamos expertise técnica com visão estratégica de negócios.
+            </p>
+            
+            <div class="about-features">
+              <div class="feature-item" id="nossa-historia">
+                <div class="feature-icon">
+                  <i class="fas fa-history" aria-hidden="true"></i>
+                </div>
+                <div class="feature-content">
+                  <h3>Nossa História</h3>
+                  <p>Fundada em 2020 por especialistas em dados, crescemos rapidamente ajudando empresas de todos os tamanhos a tomar decisões mais inteligentes.</p>
+                </div>
+              </div>
+
+              <div class="feature-item" id="equipe">
+                <div class="feature-icon">
+                  <i class="fas fa-users" aria-hidden="true"></i>
+                </div>
+                <div class="feature-content">
+                  <h3>Nossa Equipe</h3>
+                  <p>Profissionais certificados em análise de dados, BI, desenvolvimento e consultoria empresarial, sempre atualizados com as últimas tendências.</p>
+                </div>
+              </div>
+
+              <div class="feature-item" id="metodologia">
+                <div class="feature-icon">
+                  <i class="fas fa-cog" aria-hidden="true"></i>
+                </div>
+                <div class="feature-content">
+                  <h3>Nossa Metodologia</h3>
+                  <p>Processo estruturado que vai desde a coleta e limpeza dos dados até a implementação de soluções e treinamento das equipes.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="company-values">
+              <div class="value-item">
+                <i class="fas fa-target" aria-hidden="true"></i>
+                <div>
+                  <h4>Precisão</h4>
+                  <p>Dados confiáveis e análises precisas</p>
+                </div>
+              </div>
+              <div class="value-item">
+                <i class="fas fa-rocket" aria-hidden="true"></i>
+                <div>
+                  <h4>Inovação</h4>
+                  <p>Tecnologias de ponta e soluções criativas</p>
+                </div>
+              </div>
+              <div class="value-item">
+                <i class="fas fa-handshake" aria-hidden="true"></i>
+                <div>
+                  <h4>Parceria</h4>
+                  <p>Relacionamento duradouro e suporte contínuo</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contato" class="contact-section" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Entre em Contato</span>
+          <h2 id="contact-title" class="section-title">Vamos transformar seus dados juntos</h2>
+          <p class="section-description">
+            Pronto para começar? Entre em contato conosco e descubra como podemos ajudar sua empresa a crescer com dados inteligentes.
+          </p>
+        </div>
+
+        <div class="contact-content">
+          <div class="contact-info">
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-envelope" aria-hidden="true"></i>
+              </div>
+              <div class="contact-details">
+                <h3>E-mail</h3>
+                <a href="mailto:contato@coralytics.com">contato@coralytics.com</a>
+                <p>Resposta em até 2 horas úteis</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fab fa-whatsapp" aria-hidden="true"></i>
+              </div>
+              <div class="contact-details">
+                <h3>WhatsApp</h3>
+                <a href="https://wa.me/5511999999999" target="_blank" rel="noopener noreferrer">+55 (11) 99999-9999</a>
+                <p>Atendimento imediato</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-clock" aria-hidden="true"></i>
+              </div>
+              <div class="contact-details">
+                <h3>Horário de Atendimento</h3>
+                <p>Segunda a Sexta: 9h às 18h</p>
+                <p>Suporte 24h via WhatsApp</p>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" aria-labelledby="contact-form-title">
+            <h3 id="contact-form-title" class="sr-only">Formulário de Contato</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nome">Nome Completo *</label>
+                <input type="text" id="nome" name="nome" required aria-describedby="nome-error">
+                <span id="nome-error" class="error-message" role="alert"></span>
+              </div>
+              <div class="form-group">
+                <label for="email">E-mail *</label>
+                <input type="email" id="email" name="email" required aria-describedby="email-error">
+                <span id="email-error" class="error-message" role="alert"></span>
+              </div>
+            </div>
+            
+            <div class="form-row">
+              <div class="form-group">
+                <label for="empresa">Empresa</label>
+                <input type="text" id="empresa" name="empresa">
+              </div>
+              <div class="form-group">
+                <label for="telefone">Telefone</label>
+                <input type="tel" id="telefone" name="telefone">
+              </div>
+            </div>
+            
+            <div class="form-group">
+              <label for="servico">Serviço de Interesse</label>
+              <select id="servico" name="servico">
+                <option value="">Selecione um serviço</option>
+                <option value="consultoria">Consultoria Estratégica</option>
+                <option value="dashboards">Dashboards Interativos</option>
+                <option value="business-intelligence">Business Intelligence</option>
+                <option value="outros">Outros</option>
+              </select>
+            </div>
+            
+            <div class="form-group">
+              <label for="mensagem">Mensagem *</label>
+              <textarea id="mensagem" name="mensagem" rows="5" required 
+                placeholder="Conte-nos sobre seu projeto e como podemos ajudar..."
+                aria-describedby="mensagem-error"></textarea>
+              <span id="mensagem-error" class="error-message" role="alert"></span>
+            </div>
+            
+            <button type="submit" class="btn-submit">
+              <i class="fas fa-paper-plane" aria-hidden="true"></i>
+              Enviar Mensagem
+              <span class="btn-loading" aria-hidden="true">
+                <i class="fas fa-spinner fa-spin"></i>
+              </span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <div class="footer-logo">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect width="32" height="32" rx="8" fill="#4a90e2"/>
+              <path d="M8 20L12 16L16 18L20 14L24 16" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="12" cy="16" r="2" fill="white"/>
+              <circle cx="16" cy="18" r="2" fill="white"/>
+              <circle cx="20" cy="14" r="2" fill="white"/>
+              <circle cx="24" cy="16" r="2" fill="white"/>
+            </svg>
+            <span>Coralytics</span>
+          </div>
+          <p class="footer-description">
+            Transformando dados em insights poderosos para o crescimento sustentável do seu negócio.
+          </p>
+          <div class="social-links">
+            <a href="#" aria-label="LinkedIn da Coralytics" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-linkedin" aria-hidden="true"></i>
+            </a>
+            <a href="#" aria-label="Instagram da Coralytics" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-instagram" aria-hidden="true"></i>
+            </a>
+            <a href="#" aria-label="Twitter da Coralytics" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-twitter" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Serviços</h4>
+          <ul>
+            <li><a href="#consultoria">Consultoria Estratégica</a></li>
+            <li><a href="#dashboards">Dashboards Interativos</a></li>
+            <li><a href="#business-intelligence">Business Intelligence</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Empresa</h4>
+          <ul>
+            <li><a href="#nossa-historia">Nossa História</a></li>
+            <li><a href="#equipe">Equipe</a></li>
+            <li><a href="#metodologia">Metodologia</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Contato</h4>
+          <ul>
+            <li><a href="mailto:contato@coralytics.com">contato@coralytics.com</a></li>
+            <li><a href="https://wa.me/5511999999999">+55 (11) 99999-9999</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2024 Coralytics. Todos os direitos reservados.</p>
+        <div class="footer-links">
+          <a href="#privacy">Política de Privacidade</a>
+          <a href="#terms">Termos de Uso</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Coralytics",
+    "description": "Especialistas em análise de dados, Business Intelligence e consultoria empresarial",
+    "url": "https://coralytics.com",
+    "logo": "https://coralytics.com/assets/logo.svg",
+    "foundingDate": "2020",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+55-11-99999-9999",
+      "contactType": "customer service",
+      "email": "contato@coralytics.com",
+      "availableLanguage": "Portuguese"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "BR",
+      "addressLocality": "São Paulo"
+    },
+    "sameAs": [
+      "https://wa.me/5511999999999",
+      "https://linkedin.com/company/coralytics",
+      "https://instagram.com/coralytics"
+    ],
+    "service": [
+      {
+        "@type": "Service",
+        "name": "Consultoria Estratégica em Dados",
+        "description": "Consultoria especializada em transformação digital e análise de dados para empresas"
+      },
+      {
+        "@type": "Service", 
+        "name": "Dashboards Interativos",
+        "description": "Criação de dashboards personalizados e visualizações de dados interativas"
+      },
+      {
+        "@type": "Service",
+        "name": "Business Intelligence",
+        "description": "Soluções completas de BI com análise preditiva e machine learning"
+      }
+    ]
+  }
+  </script>
+
+  <script src="script.js"></script>
+</body>
+</html>
